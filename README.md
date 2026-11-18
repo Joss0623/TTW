@@ -8,6 +8,8 @@ Pattern Recognition · 2026
 
 [Paper](paper/manuscript.pdf)
 
+[Publisher / DOI](https://doi.org/10.1016/j.patcog.2026.114947) · [BibTeX](https://joss0623.github.io/citations/ttw.bib)
+
 ## Overview
 
 Explicitly use timestamps to represent recurring temporal patterns, separate them from residual dynamics, and combine their forecasts.
