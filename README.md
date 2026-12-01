@@ -1,15 +1,13 @@
-# Timestamp Modeling Experiments
+# Archived predecessor of TTW
 
-This repository contains the TERNet timestamp-modeling experiments, including pattern extraction, residual forecasting, and learned forecast fusion.
+This repository contains earlier TERNet timestamp-modeling experiments. The canonical published work is:
 
-## Implementation
+**Explicit timestamp modeling for long-term time series forecasting via pattern and residual fusion**
 
-- `models/TERNet.py`: pattern and residual modeling with learned fusion.
-- `models/TERNet_DLinear.py` and `models/TERNet_TST.py`: alternative forecasting backbones.
-- `models/TERNet_nopk.py`: an experimental variant.
+Pattern Recognition, Volume 183, Part A, March 2027, Article 114947.
 
-For the maintained paper projects and publication resources, see [Simengxu Qiao’s research homepage](https://joss0623.github.io/).
+- [Canonical TTW repository](https://github.com/Joss0623/TTW)
+- [Published paper / DOI](https://doi.org/10.1016/j.patcog.2026.114947)
+- [TTW project page](https://joss0623.github.io/projects/ttw/)
 
-## Acknowledgments
-
-This code builds on [CycleNet](https://github.com/ACAT-SCUT/CycleNet) and its forecasting infrastructure. Please refer to the upstream repository for the CycleNet paper, official implementation, and original authors. Existing license notices are retained.
+This historical repository is archived. Use TTW for the paper, implementation and publication metadata. Existing code history and upstream license notices are retained; the implementation builds on CycleNet and related forecasting infrastructure.
