@@ -2,13 +2,15 @@
 
 **Explicit Timestamp Modeling for Long-term Time Series Forecasting via Pattern and Residual Fusion**
 
-Pattern Recognition · 2026
+Pattern Recognition · 2027 · Published · Volume 183, Part A, Article 114947
 
 [Project page](https://joss0623.github.io/projects/ttw/) · [Research homepage](https://joss0623.github.io/)
 
-[Paper](paper/manuscript.pdf)
+[Published paper / DOI](https://doi.org/10.1016/j.patcog.2026.114947) · [Author manuscript](paper/manuscript.pdf)
 
 [Publisher / DOI](https://doi.org/10.1016/j.patcog.2026.114947) · [BibTeX](https://joss0623.github.io/citations/ttw.bib)
+
+This is the canonical paper repository. Earlier TSE_Net / TERNet and TTW-MLP experiments are predecessor implementations; publication metadata and resources follow the published Pattern Recognition article.
 
 ## Overview
 

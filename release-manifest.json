@@ -81,5 +81,16 @@
     "code/exp/exp_main.py": "598cf1889c82ae696986c6d8ca3c8102153e96c9cbc43e2ebba2bc4fac3ad333",
     "code/exp/exp_basic.py": "b5cec12e5c92e8e5e87ca93f2fce14d13cb81abb782195080f345cbf8941d653"
   },
-  "python_syntax_failures": []
+  "python_syntax_failures": [],
+  "publication": {
+    "title": "Explicit timestamp modeling for long-term time series forecasting via pattern and residual fusion",
+    "journal": "Pattern Recognition",
+    "year": 2027,
+    "volume": "183",
+    "part": "A",
+    "article": "114947",
+    "doi": "10.1016/j.patcog.2026.114947",
+    "status": "Published"
+  },
+  "canonical_repository": "https://github.com/Joss0623/TTW"
 }
