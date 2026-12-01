@@ -53,3 +53,7 @@ python run.py --help
 ## Acknowledgments and license
 
 The implementation builds on existing forecasting research libraries. Original license notices are retained inside `code/`. Upstream sources include [Time-Series-Library](https://github.com/thuml/Time-Series-Library) and [CycleNet](https://github.com/ACAT-SCUT/CycleNet). The paper and figures retain their respective authors' rights.
+
+## Consolidated development history
+
+The earlier `Joss0623/TSE_Net` experiments and their complete Git history are preserved in the [legacy/tse-net branch](https://github.com/Joss0623/TTW/tree/legacy/tse-net). The `main` branch remains the published TTW implementation; merging the history does not replace its model code.
